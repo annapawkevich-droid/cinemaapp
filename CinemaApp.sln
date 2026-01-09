@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "CinemaApp", "CinemaApp\CinemaApp.pyproj", "{9EF1993C-B512-4294-A9DC-1FEB2E5620B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9EF1993C-B512-4294-A9DC-1FEB2E5620B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EF1993C-B512-4294-A9DC-1FEB2E5620B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4F36836C-F32D-4C43-865E-34B71B1E12A1}
+	EndGlobalSection
+EndGlobal
